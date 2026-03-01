@@ -17,6 +17,9 @@ This project demonstrates modern **LLM fine-tuning + retrieval + evaluation + de
 # Github - 
 https://github.com/sharath199324/IndustryGPT-Specialized-LLM-Bot-Using-Pre-Trained-Models-main.git
 ---
+# Research Project - 
+https://docs.google.com/document/d/1HmqLx6SKwupzLDNDEJuLMF76cbc04atf/edit?usp=drive_link&ouid=105164809986658397139&rtpof=true&sd=true
+---
 
 # 🏗️ System Architecture
 
